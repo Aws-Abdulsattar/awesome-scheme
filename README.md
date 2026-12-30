@@ -1,3 +1,4 @@
+
 # Awesome Scheme
 
 [![Awesome](https://awesome.re/badge.svg)](https://awesome.re)
@@ -9,8 +10,7 @@
 
 ## Contents
 
-- [Events (2021)](#events-2021)
-- [Advocacy](#advocacy)
+-  [Advocacy](#advocacy)
 - [Standards](#standards)
 - [Implementations](#implementations)
 - [Package Managers](#package-managers)
